@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=KeepassGTK
+Comment=Password manager
+Exec=keepassgtk
+Type=Application
+DBusActivatable=true
+Icon=io.github.keepassgtk.KeepassGTK
+Categories=Utility;Security;
+Terminal=false
+StartupNotify=true

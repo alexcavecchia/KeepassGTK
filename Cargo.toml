@@ -1,0 +1,30 @@
+[package]
+name = "keepassgtk"
+version = "0.1.0"
+edition = "2024"
+description = "KeepassGTK - Rust port of KeePassXC with LibAdwaita"
+license = "LGPL-2.1-or-later"
+
+[dependencies]
+# WebAuthn/passkey support: ES256 (P-256) credential keys.
+p256 = { version = "0.13", features = ["ecdsa", "pem", "std"] }
+gtk4 = { version = "0.9", features = ["v4_14"] }
+libadwaita = { version = "0.7", features = ["v1_7"] }
+keepass = { version = "0.8", features = ["save_kdbx4"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+sha1 = "0.10"
+sha2 = "0.10"
+hmac = "0.12"
+base32 = "0.5"
+base64 = "0.22"
+uuid = { version = "1", features = ["v4"] }
+chrono = "0.4"
+aes = "0.8"
+cbc = "0.1"
+qrcode = { path = "third_party/qrcode", default-features = false }
+
+[[bin]]
+name = "keepassgtk-proxy"
+path = "src/bin/keepassgtk-proxy.rs"

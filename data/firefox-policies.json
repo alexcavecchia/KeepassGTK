@@ -1,0 +1,13 @@
+{
+  "policies": {
+    "Preferences": {
+      "xpinstall.signatures.required": false
+    },
+    "ExtensionSettings": {
+      "keepassgtk-browser@keepassgtk": {
+        "installation_mode": "force_installed",
+        "install_url": "file:///usr/share/keepassgtk/browser-extension/keepassgtk-browser@keepassgtk.xpi"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+app-id: io.github.keepassgtk.KeepassGTK
+runtime: org.gnome.Platform
+runtime-version: "49"
+sdk: org.gnome.Sdk
+# The GNOME 49 SDK already ships a Rust toolchain in
+# /usr/lib/sdk/rust-stable (rustc 1.98 and cargo), so no extra SDK extension is
+# declared. The build below prepends its bin directory to PATH.
+command: keepassgtk
+finish-args:
+  - --share=ipc
+  - --socket=x11
+  - --socket=wayland
+  - --device=dri
+  # D-Bus activation and single-instance handling.
+  - --own-name=io.github.keepassgtk.KeepassGTK
+  - --own-name=io.github.keepassgtk.KeepassGTK.Quick
+  - --talk-name=org.kde.StatusNotifierWatcher
+  # Used to detect whether the bundled GNOME Shell extension is enabled; when
+  # it is, the extension draws the status icon and the legacy tray is skipped.
+  - --talk-name=org.gnome.Shell.Extensions
+  # KeePass databases are regular files in the home directory. Without host
+  # home access the GTK file chooser would only see the sandbox.
+  - --filesystem=home
+  # IPC socket consumed by keepassgtk-proxy and the Secret Service bridge.
+  # The sandbox has a private runtime dir, so the socket lives in a dedicated
+  # subdirectory that is explicitly shared with the host.
+  - --filesystem=xdg-run/keepassgtk:create
+modules:
+  # The GNOME SDK does not ship libsodium, which the browser integration and
+  # the keyring helpers load at runtime.
+  - name: libsodium
+    buildsystem: autotools
+    sources:
+      - type: archive
+        url: https://github.com/jedisct1/libsodium/releases/download/1.0.20-RELEASE/libsodium-1.0.20.tar.gz
+        sha256: ebb65ef6ca439333c2bb41a0c1990587288da07f6c7fd07cb3a18cc18d30ce19
+
+  - name: keepassgtk
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      env:
+        CARGO_HOME: /run/build/keepassgtk/cargo
+    build-commands:
+      - cargo build --offline --release
+      - install -Dm755 target/release/keepassgtk /app/bin/keepassgtk
+      - install -Dm755 target/release/keepassgtk-proxy /app/bin/keepassgtk-proxy
+    post-install:
+      - install -Dm644 data/io.github.keepassgtk.KeepassGTK.desktop /app/share/applications/io.github.keepassgtk.KeepassGTK.desktop
+      - install -Dm644 data/io.github.keepassgtk.KeepassGTK.flatpak.service /app/share/dbus-1/services/io.github.keepassgtk.KeepassGTK.service
+      - install -Dm644 data/icons/hicolor/256x256/apps/io.github.keepassgtk.KeepassGTK.png /app/share/icons/hicolor/256x256/apps/io.github.keepassgtk.KeepassGTK.png
+      - install -Dm644 data/icons/hicolor/scalable/apps/io.github.keepassgtk.KeepassGTK.svg /app/share/icons/hicolor/scalable/apps/io.github.keepassgtk.KeepassGTK.svg
+      - install -Dm644 data/icons/hicolor/symbolic/apps/io.github.keepassgtk.KeepassGTK-symbolic.svg /app/share/icons/hicolor/symbolic/apps/io.github.keepassgtk.KeepassGTK-symbolic.svg
+      - install -Dm644 data/icons/hicolor/symbolic/actions/avatar-default-symbolic.svg /app/share/icons/hicolor/symbolic/actions/avatar-default-symbolic.svg
+      - install -Dm644 data/icons/hicolor/symbolic/actions/database-symbolic.svg /app/share/icons/hicolor/symbolic/actions/database-symbolic.svg
+      - install -Dm644 data/icons/hicolor/symbolic/actions/dice3-symbolic.svg /app/share/icons/hicolor/symbolic/actions/dice3-symbolic.svg
+      - install -Dm644 data/icons/hicolor/symbolic/actions/emblem-shared-symbolic.svg /app/share/icons/hicolor/symbolic/actions/emblem-shared-symbolic.svg
+      - install -Dm644 data/icons/hicolor/scalable/actions/keepassgtk-database-symbolic.svg /app/share/icons/hicolor/scalable/actions/keepassgtk-database-symbolic.svg
+      - install -Dm644 data/icons/hicolor/scalable/actions/keepassgtk-dice3-symbolic.svg /app/share/icons/hicolor/scalable/actions/keepassgtk-dice3-symbolic.svg
+      - install -Dm644 data/icons/hicolor/scalable/actions/keepassgtk-emblem-shared-symbolic.svg /app/share/icons/hicolor/scalable/actions/keepassgtk-emblem-shared-symbolic.svg
+      - install -Dm644 data/icons/hicolor/scalable/actions/keepassgtk-statistics-symbolic.svg /app/share/icons/hicolor/scalable/actions/keepassgtk-statistics-symbolic.svg
+      - install -Dm644 data/io.github.keepassgtk.KeepassGTK.metainfo.xml /app/share/metainfo/io.github.keepassgtk.KeepassGTK.metainfo.xml
+      - install -Dm644 LICENSE /app/share/licenses/keepassgtk/LICENSE
+      # build.rs compiled the non-empty gettext catalogs into target/release/locale.
+      - if [ -d target/release/locale ]; then cp -a target/release/locale/. /app/share/locale/; fi
+    sources:
+      # The script scripts/build-flatpak.sh creates this tarball from the
+      # working tree, excluding build artifacts. Using an archive (instead of a
+      # dir source) avoids feeding target/ (tens of gigabytes) to flatpak-builder.
+      - type: archive
+        path: ../../target/keepassgtk-src.tar.gz

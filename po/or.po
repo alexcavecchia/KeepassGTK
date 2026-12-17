@@ -1,0 +1,2841 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: keepassgtk 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 00:30\n"
+"PO-Revision-Date: 2026-12-17 00:30\n"
+"Last-Translator: \n"
+"Language-Team: or\n"
+"Language: or\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/gui/window.rs:2979
+msgid " Groups and all their contents will be deleted."
+msgstr ""
+
+#: src/gui/window.rs:2992
+msgid " Groups and all their contents will be moved."
+msgstr ""
+
+#: src/gui/window.rs:3553
+msgid "\"{}\" deleted"
+msgstr ""
+
+#: src/gui/window.rs:3548
+msgid "\"{}\" moved to the trash"
+msgstr ""
+
+#: src/gui/generator.rs:280 src/gui/generator.rs:285
+msgid "(SYSTEM) eff_large.wordlist"
+msgstr ""
+
+#: src/gui/generator.rs:640
+msgid "(USER) {}"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2136
+msgid "+"
+msgstr ""
+
+#: src/gui/favicon.rs:57
+msgid "0 of {}"
+msgstr ""
+
+#: src/gui/entry_editor.rs:691
+msgid "1 day"
+msgstr ""
+
+#: src/gui/window.rs:2745
+msgid "1 item selected"
+msgstr ""
+
+#: src/gui/entry_editor.rs:694
+msgid "1 month"
+msgstr ""
+
+#: src/gui/entry_editor.rs:692
+msgid "1 week"
+msgstr ""
+
+#: src/gui/entry_editor.rs:697
+msgid "1 year"
+msgstr ""
+
+#: src/gui/window.rs:5133
+msgid "1Password CSV"
+msgstr ""
+
+#: src/gui/entry_editor.rs:693
+msgid "2 weeks"
+msgstr ""
+
+#: src/gui/entry_editor.rs:695
+msgid "3 months"
+msgstr ""
+
+#: src/gui/entry_editor.rs:696
+msgid "6 months"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2067
+msgid "?"
+msgstr ""
+
+#: src/core/db.rs:2581 src/gui/window.rs:2359
+msgid "A group with that name already exists"
+msgstr ""
+
+#: src/gui/passkey_prompt.rs:44
+msgid "A passkey will be created for the account \"{}\" and stored in the database."
+msgstr ""
+
+#: src/core/db.rs:1958
+msgid "AES-KDF ({} rounds)"
+msgstr ""
+
+#: src/gui/window.rs:5428
+msgid "About"
+msgstr ""
+
+#: src/gui/window.rs:5279
+msgid "Access Key"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2482
+msgid "Accessed at:"
+msgstr ""
+
+#: src/gui/preferences.rs:1341
+msgid "Active"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1121 src/gui/entry_editor.rs:1277 src/gui/entry_editor.rs:2363 src/gui/preferences.rs:1659
+msgid "Add"
+msgstr ""
+
+#: src/gui/window.rs:3493
+msgid "Add Entry"
+msgstr ""
+
+#: src/gui/window.rs:3808
+msgid "Add File..."
+msgstr ""
+
+#: src/gui/window.rs:1046
+msgid "Add New Entry"
+msgstr ""
+
+#: src/gui/preferences.rs:1641
+msgid "Add app…"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1333
+msgid "Add attachment"
+msgstr ""
+
+#: src/gui/window.rs:1211
+msgid "Add entry or group"
+msgstr ""
+
+#: src/gui/database_settings.rs:789
+msgid "Add extra protection..."
+msgstr ""
+
+#: src/gui/generator.rs:293
+msgid "Add word list"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2390 src/gui/entry_editor.rs:2434
+msgid "Additional URL"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2354
+msgid "Additional URLs"
+msgstr ""
+
+#: src/gui/window.rs:1595
+msgid "Additional credentials"
+msgstr ""
+
+#: src/gui/preferences.rs:1147
+msgid "Advanced"
+msgstr ""
+
+#: src/gui/totp.rs:751 src/gui/window.rs:5256
+msgid "Aegis HTML"
+msgstr ""
+
+#: src/gui/totp.rs:747 src/gui/window.rs:5251
+msgid "Aegis JSON"
+msgstr ""
+
+#: src/gui/totp.rs:479
+msgid "Algorithm"
+msgstr ""
+
+#: src/gui/entry_editor.rs:857 src/gui/generator.rs:251
+msgid "All groups"
+msgstr ""
+
+#: src/gui/preferences.rs:1362
+msgid "Allow export"
+msgstr ""
+
+#: src/gui/preferences.rs:1347
+msgid "Allow import"
+msgstr ""
+
+#: src/gui/preferences.rs:1236
+msgid "Allow returning expired credentials"
+msgstr ""
+
+#: src/gui/entry_editor.rs:837 src/gui/generator.rs:236
+msgid "Also choose from:"
+msgstr ""
+
+#: src/gui/preferences.rs:777
+msgid "Always ask before running Auto-Type"
+msgstr ""
+
+#: src/gui/window.rs:4873 src/gui/window.rs:5402
+msgid "Always on Top"
+msgstr ""
+
+#: src/gui/preferences.rs:719
+msgid "Appearance and passwords"
+msgstr ""
+
+#: src/gui/preferences.rs:130 src/gui/window.rs:3752
+msgid "Application Settings"
+msgstr ""
+
+#: src/gui/database_settings.rs:172 src/gui/entry_editor.rs:116
+msgid "Apply"
+msgstr ""
+
+#: src/core/db.rs:1965
+msgid "Argon2d (iterations: {}, memory: {} MiB, parallelism: {})"
+msgstr ""
+
+#: src/core/db.rs:1978
+msgid "Argon2id (iterations: {}, memory: {} MiB, parallelism: {})"
+msgstr ""
+
+#: src/gui/preferences.rs:1502
+msgid "Ask to unlock the database before searching"
+msgstr ""
+
+#: src/gui/preferences.rs:1212
+msgid "Ask to unlock the database if it is locked"
+msgstr ""
+
+#: src/gui/window.rs:3815
+msgid "Attach File"
+msgstr ""
+
+#: src/gui/window.rs:1152
+msgid "Attachment"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1250 src/gui/window.rs:3764
+msgid "Attachments"
+msgstr ""
+
+#: src/gui/window.rs:3769
+msgid "Attachments - {}"
+msgstr ""
+
+#: src/gui/preferences.rs:1456
+msgid "Authorization"
+msgstr ""
+
+#: src/gui/entry_editor.rs:101 src/gui/preferences.rs:506 src/gui/window.rs:3656 src/gui/window.rs:4704
+msgid "Auto-Type"
+msgstr ""
+
+#: src/gui/preferences.rs:840
+msgid "Auto-Type delay:"
+msgstr ""
+
+#: src/gui/preferences.rs:826
+msgid "Auto-Type start delay:"
+msgstr ""
+
+#: src/gui/preferences.rs:638
+msgid "Automatically reload the database when there are external modifications"
+msgstr ""
+
+#: src/gui/preferences.rs:614
+msgid "Automatically saves after each change"
+msgstr ""
+
+#: src/gui/preferences.rs:630
+msgid "Automatically saves non-data changes when locking the database"
+msgstr ""
+
+#: src/gui/preferences.rs:622
+msgid "Automatically saves when locking database"
+msgstr ""
+
+#: src/gui/database_settings.rs:639
+msgid "Autosave delay"
+msgstr ""
+
+#: src/gui/statistics.rs:292
+msgid "Average password length"
+msgstr ""
+
+#: src/gui/favicon.rs:35 src/gui/page.rs:88 src/gui/page.rs:190
+msgid "Back"
+msgstr ""
+
+#: src/gui/preferences.rs:646
+msgid "Back up the database before saving"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1473
+msgid "Background color:"
+msgstr ""
+
+#: src/gui/window.rs:4244 src/gui/window.rs:4272
+msgid "Backup"
+msgstr ""
+
+#: src/gui/window.rs:4268
+msgid "Backup created: {}"
+msgstr ""
+
+#: src/gui/preferences.rs:501
+msgid "Basic settings"
+msgstr ""
+
+#: src/gui/window.rs:5131
+msgid "Bitwarden JSON"
+msgstr ""
+
+#: src/gui/preferences.rs:1564
+msgid "Block group"
+msgstr ""
+
+#: src/gui/database_settings.rs:1279
+msgid "Breadcrumb"
+msgstr ""
+
+#: src/gui/database_settings.rs:26 src/gui/preferences.rs:54 src/gui/preferences.rs:207
+msgid "Browser Integration"
+msgstr ""
+
+#: src/gui/statistics.rs:34
+msgid "Browser Statistics"
+msgstr ""
+
+#: src/gui/entry_editor.rs:102
+msgid "Browser integration"
+msgstr ""
+
+#: src/gui/preferences.rs:1164
+msgid "Browsers installed using Snap or Flatpak are not supported. The KeepassGTK browser extension is required for browser integration to work. Download it on the <a href=\"https://github.com/alexcavecchia/KeepassGTK\">project page</a>"
+msgstr ""
+
+#: src/gui/preferences.rs:1265
+msgid "Browsers installed via Snap or Flatpak need additional permissions to access the integration service."
+msgstr ""
+
+#: src/gui/window.rs:5130
+msgid "CSV"
+msgstr ""
+
+#: src/gui/window.rs:4000
+msgid "CSV exported"
+msgstr ""
+
+#: src/gui/window.rs:5142
+msgid "CSV file"
+msgstr ""
+
+#: src/gui/database_settings.rs:171 src/gui/database_settings.rs:725 src/gui/database_settings.rs:840 src/gui/database_settings.rs:1017 src/gui/database_settings.rs:1140 src/gui/database_settings.rs:1188 src/gui/entry_editor.rs:115 src/gui/entry_editor.rs:2610 src/gui/favicon.rs:46 src/gui/passkey_prompt.rs:72 src/gui/preferences.rs:440 src/gui/totp.rs:441 src/gui/totp_import.rs:92 src/gui/totp_import.rs:467 src/gui/window.rs:251 src/gui/window.rs:325 src/gui/window.rs:354 src/gui/window.rs:390
+msgid "Cancel"
+msgstr ""
+
+#: src/gui/database_settings.rs:1283
+msgid "Certificates"
+msgstr ""
+
+#: src/gui/database_settings.rs:780 src/gui/database_settings.rs:801 src/gui/database_settings.rs:810
+msgid "Change password"
+msgstr ""
+
+#: src/gui/entry_editor.rs:800 src/gui/generator.rs:198
+msgid "Character Type"
+msgstr ""
+
+#: src/gui/generator.rs:707
+msgid "Characters: {}"
+msgstr ""
+
+#: src/gui/totp_import.rs:460 src/gui/totp_import.rs:470
+msgid "Choose Entry"
+msgstr ""
+
+#: src/gui/totp_import.rs:179
+msgid "Choose another entry"
+msgstr ""
+
+#: src/gui/entry_editor.rs:409
+msgid "Choose color"
+msgstr ""
+
+#: src/gui/database_settings.rs:533
+msgid "Choose display icon"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1964
+msgid "Choose icon"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1941
+msgid "Choose icon..."
+msgstr ""
+
+#: src/gui/passkey_prompt.rs:49
+msgid "Choose the account you want to sign in with."
+msgstr ""
+
+#: src/gui/preferences.rs:662
+msgid "Choose the folder"
+msgstr ""
+
+#: src/gui/totp_import.rs:109
+msgid "Choose which entry should receive each token. The suggestions are based on the issuer, account name and URL of the entries."
+msgstr ""
+
+#: src/gui/entry_editor.rs:2094
+msgid "Choose window title"
+msgstr ""
+
+#: src/gui/database_settings.rs:985
+msgid "Cipher"
+msgstr ""
+
+#: src/gui/database_settings.rs:495 src/gui/database_settings.rs:534
+msgid "Clear"
+msgstr ""
+
+#: src/gui/preferences.rs:872
+msgid "Clear clipboard after"
+msgstr ""
+
+#: src/gui/window.rs:1156
+msgid "Clear filters"
+msgstr ""
+
+#: src/gui/window.rs:950
+msgid "Clear recents list"
+msgstr ""
+
+#: src/gui/preferences.rs:900
+msgid "Clear search after"
+msgstr ""
+
+#: src/gui/window.rs:1367
+msgid "Clear selection"
+msgstr ""
+
+#: src/gui/window.rs:2156
+msgid "Click a group to rename"
+msgstr ""
+
+#: src/gui/statistics.rs:538
+msgid "Click entries to change"
+msgstr ""
+
+#: src/gui/window.rs:4461 src/gui/window.rs:4470 src/gui/window.rs:5193
+msgid "Clone Entry"
+msgstr ""
+
+#: src/gui/database_settings.rs:418 src/gui/favicon.rs:222 src/gui/generator.rs:433 src/gui/statistics.rs:100 src/gui/window.rs:3824
+msgid "Close"
+msgstr ""
+
+#: src/gui/window.rs:5171
+msgid "Close Database"
+msgstr ""
+
+#: src/gui/totp.rs:800
+msgid "Codes refresh automatically while this window is open."
+msgstr ""
+
+#: src/core/db.rs:3115
+msgid "Common password"
+msgstr ""
+
+#: src/gui/window.rs:5239
+msgid "Configure TOTP"
+msgstr ""
+
+#: src/gui/preferences.rs:428
+msgid "Confirm password or PIN"
+msgstr ""
+
+#: src/gui/preferences.rs:1486
+msgid "Confirm when clients obtain passwords"
+msgstr ""
+
+#: src/gui/preferences.rs:1494
+msgid "Confirm when clients request removal"
+msgstr ""
+
+#: src/gui/passkey_prompt.rs:73
+msgid "Continue"
+msgstr ""
+
+#: src/gui/preferences.rs:1069
+msgid "Convenience"
+msgstr ""
+
+#: src/gui/database_settings.rs:1046
+msgid "Convert KeePassHTTP data"
+msgstr ""
+
+#: src/gui/totp.rs:276 src/gui/totp.rs:404
+msgid "Copy"
+msgstr ""
+
+#: src/gui/window.rs:5224
+msgid "Copy Attribute"
+msgstr ""
+
+#: src/gui/window.rs:3601 src/gui/window.rs:5212
+msgid "Copy Password"
+msgstr ""
+
+#: src/gui/window.rs:5232
+msgid "Copy Password and TOTP"
+msgstr ""
+
+#: src/gui/window.rs:1054
+msgid "Copy Password to Clipboard"
+msgstr ""
+
+#: src/gui/totp.rs:854 src/gui/window.rs:5230
+msgid "Copy TOTP"
+msgstr ""
+
+#: src/gui/entry_editor.rs:525 src/gui/window.rs:3617 src/gui/window.rs:5217
+msgid "Copy URL"
+msgstr ""
+
+#: src/gui/window.rs:1056
+msgid "Copy URL to Clipboard"
+msgstr ""
+
+#: src/gui/window.rs:3585 src/gui/window.rs:5207
+msgid "Copy Username"
+msgstr ""
+
+#: src/gui/window.rs:1052
+msgid "Copy Username to Clipboard"
+msgstr ""
+
+#: src/gui/preferences.rs:705
+msgid "Copy data on double-click in the displayed entry"
+msgstr ""
+
+#: src/gui/window.rs:1371
+msgid "Copy entries and groups"
+msgstr ""
+
+#: src/gui/entry_editor.rs:587
+msgid "Copy password"
+msgstr ""
+
+#: src/gui/generator.rs:116
+msgid "Copy to clipboard"
+msgstr ""
+
+#: src/gui/entry_editor.rs:573
+msgid "Copy username"
+msgstr ""
+
+#: src/gui/window.rs:3818
+msgid "Could not add attachment"
+msgstr ""
+
+#: src/gui/window.rs:2292
+msgid "Could not add entry"
+msgstr ""
+
+#: src/gui/window.rs:3557
+msgid "Could not delete entry"
+msgstr ""
+
+#: src/gui/window.rs:3853
+msgid "Could not export group"
+msgstr ""
+
+#: src/gui/window.rs:3121
+msgid "Could not save"
+msgstr ""
+
+#: src/gui/window.rs:3800
+msgid "Could not save attachment"
+msgstr ""
+
+#: src/gui/window.rs:2216
+msgid "Could not update entry"
+msgstr ""
+
+#: src/gui/window.rs:391 src/gui/window.rs:1675
+msgid "Create"
+msgstr ""
+
+#: src/gui/totp_import.rs:159
+msgid "Create a new entry"
+msgstr ""
+
+#: src/gui/window.rs:1671
+msgid "Create database"
+msgstr ""
+
+#: src/gui/window.rs:1483
+msgid "Create or open a KeePass vault to get started."
+msgstr ""
+
+#: src/gui/database_settings.rs:1072
+msgid "Created"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2480
+msgid "Created in:"
+msgstr ""
+
+#: src/gui/database_settings.rs:898
+msgid "Credentials"
+msgstr ""
+
+#: src/gui/window.rs:4916
+msgid "Ctrl+N  New entry\nCtrl+O  Open database\nCtrl+S  Save\nCtrl+F  Search\nCtrl+L  Lock\nCtrl+Q  Quit"
+msgstr ""
+
+#: src/gui/totp.rs:465
+msgid "Custom"
+msgstr ""
+
+#: src/gui/preferences.rs:1368
+msgid "Custom certificate"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1799
+msgid "Custom icon {}"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1801
+msgid "Custom icon {} — {}"
+msgstr ""
+
+#: src/gui/database_settings.rs:1558
+msgid "Custom icon {} — {} entry/entries"
+msgstr ""
+
+#: src/gui/totp.rs:475
+msgid "Custom settings"
+msgstr ""
+
+#: src/gui/window.rs:1369
+msgid "Cut entries and groups"
+msgstr ""
+
+#: src/gui/preferences.rs:724 src/gui/window.rs:5392
+msgid "Dark"
+msgstr ""
+
+#: src/gui/window.rs:5436
+msgid "Database"
+msgstr ""
+
+#: src/gui/database_settings.rs:447
+msgid "Database Description:"
+msgstr ""
+
+#: src/gui/database_settings.rs:431
+msgid "Database Metadata"
+msgstr ""
+
+#: src/gui/window.rs:4380 src/gui/window.rs:5106
+msgid "Database Reports"
+msgstr ""
+
+#: src/gui/window.rs:4360 src/gui/window.rs:5101
+msgid "Database Security"
+msgstr ""
+
+#: src/gui/database_settings.rs:181 src/gui/database_settings.rs:625 src/gui/window.rs:1074 src/gui/window.rs:3680 src/gui/window.rs:3690 src/gui/window.rs:4328 src/gui/window.rs:4340 src/gui/window.rs:5096
+msgid "Database Settings"
+msgstr ""
+
+#: src/gui/statistics.rs:121 src/gui/window.rs:3704 src/gui/window.rs:3716
+msgid "Database Statistics"
+msgstr ""
+
+#: src/gui/statistics.rs:247 src/gui/window.rs:3412
+msgid "Database created"
+msgstr ""
+
+#: src/gui/statistics.rs:244
+msgid "Database name"
+msgstr ""
+
+#: src/gui/database_settings.rs:439
+msgid "Database name:"
+msgstr ""
+
+#: src/gui/window.rs:3938
+msgid "Database password"
+msgstr ""
+
+#: src/gui/window.rs:3120 src/gui/window.rs:4231
+msgid "Database saved"
+msgstr ""
+
+#: src/gui/database_settings.rs:943
+msgid "Database version:"
+msgstr ""
+
+#: src/core/db.rs:111
+msgid "Database {} is open read-only — convert it to KDBX 4 to save."
+msgstr ""
+
+#: src/gui/database_settings.rs:456
+msgid "Default username:"
+msgstr ""
+
+#: src/gui/window.rs:1050 src/gui/window.rs:3524 src/gui/window.rs:5198
+msgid "Delete Entry"
+msgstr ""
+
+#: src/gui/window.rs:4814 src/gui/window.rs:4825 src/gui/window.rs:4833 src/gui/window.rs:5339
+msgid "Delete Group"
+msgstr ""
+
+#: src/gui/window.rs:1373
+msgid "Delete entries and groups (move to trash)"
+msgstr ""
+
+#: src/gui/window.rs:3571
+msgid "Delete entry"
+msgstr ""
+
+#: src/gui/window.rs:2999
+msgid "Delete items"
+msgstr ""
+
+#: src/gui/database_settings.rs:1531
+msgid "Delete selected icons"
+msgstr ""
+
+#: src/gui/window.rs:2985
+msgid "Delete {}? Groups outside the trash will be moved to the trash and those already in it will be permanently deleted."
+msgstr ""
+
+#: src/gui/statistics.rs:245
+msgid "Description"
+msgstr ""
+
+#: src/gui/totp.rs:485
+msgid "Digits"
+msgstr ""
+
+#: src/gui/database_settings.rs:1044
+msgid "Disconnect all browsers"
+msgstr ""
+
+#: src/gui/database_settings.rs:1122
+msgid "Disconnected browsers"
+msgstr ""
+
+#: src/gui/database_settings.rs:678
+msgid "Display Icon"
+msgstr ""
+
+#: src/gui/database_settings.rs:488
+msgid "Display color:"
+msgstr ""
+
+#: src/gui/database_settings.rs:525
+msgid "Display icon:"
+msgstr ""
+
+#: src/gui/database_settings.rs:480
+msgid "Display name:"
+msgstr ""
+
+#: src/gui/entry_editor.rs:773
+msgid "Do not allow rule changes when typing"
+msgstr ""
+
+#: src/gui/database_settings.rs:1369
+msgid "Do not display this database"
+msgstr ""
+
+#: src/gui/totp_import.rs:161
+msgid "Do not import"
+msgstr ""
+
+#: src/gui/entry_editor.rs:844 src/gui/generator.rs:238
+msgid "Do not include:"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2321
+msgid "Do not use this entry with Basic HTTP Authentication"
+msgstr ""
+
+#: src/gui/window.rs:4936
+msgid "Documentation"
+msgstr ""
+
+#: src/gui/favicon.rs:42 src/gui/window.rs:4761 src/gui/window.rs:4784 src/gui/window.rs:5374
+msgid "Download All Favicons"
+msgstr ""
+
+#: src/gui/window.rs:4726 src/gui/window.rs:4730 src/gui/window.rs:4739 src/gui/window.rs:4743 src/gui/window.rs:5323
+msgid "Download Favicon"
+msgstr ""
+
+#: src/gui/entry_editor.rs:530 src/gui/entry_editor.rs:1949
+msgid "Download favicon"
+msgstr ""
+
+#: src/gui/statistics.rs:267
+msgid "Duplicate passwords"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2365
+msgid "Edit"
+msgstr ""
+
+#: src/gui/window.rs:3507
+msgid "Edit Entry"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1123
+msgid "Edit Name"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2011
+msgid "Enable Auto-Type for this entry"
+msgstr ""
+
+#: src/gui/preferences.rs:1470
+msgid "Enable KeepassGTK Freedesktop.org Secret Service integration"
+msgstr ""
+
+#: src/gui/database_settings.rs:1356
+msgid "Enable Secret Service to access these settings."
+msgstr ""
+
+#: src/gui/preferences.rs:1157
+msgid "Enable browser integration"
+msgstr ""
+
+#: src/gui/database_settings.rs:627
+msgid "Enable compression (recommended)"
+msgstr ""
+
+#: src/gui/preferences.rs:1178
+msgid "Enable integration for these browsers:"
+msgstr ""
+
+#: src/gui/preferences.rs:1288
+msgid "Enable integration with SSH agent"
+msgstr ""
+
+#: src/gui/preferences.rs:916
+msgid "Enable quick database unlock (Touch ID / Windows Hello)"
+msgstr ""
+
+#: src/format/totp.rs:185
+msgid "Encrypted 2FAS backups are not supported. Export a plain JSON backup instead."
+msgstr ""
+
+#: src/format/totp.rs:174
+msgid "Encrypted Aegis backups are not supported. Export a plain (unencrypted) JSON backup instead."
+msgstr ""
+
+#: src/format/totp.rs:188
+msgid "Encrypted Ente Auth backups are not supported. Export a plain text file instead."
+msgstr ""
+
+#: src/format/totp.rs:182 src/format/totp.rs:194
+msgid "Encrypted backups are not supported. Export a plain backup instead."
+msgstr ""
+
+#: src/gui/window.rs:2344
+msgid "Enter the name of the new group"
+msgstr ""
+
+#: src/gui/database_settings.rs:802
+msgid "Enter the new database master password."
+msgstr ""
+
+#: src/gui/window.rs:5437
+msgid "Entries"
+msgstr ""
+
+#: src/gui/statistics.rs:287
+msgid "Entries excluded from reports"
+msgstr ""
+
+#: src/gui/generator.rs:709
+msgid "Entropy: {} bits"
+msgstr ""
+
+#: src/gui/window.rs:1448
+msgid "Entry"
+msgstr ""
+
+#: src/gui/window.rs:2288
+msgid "Entry added"
+msgstr ""
+
+#: src/gui/window.rs:4468
+msgid "Entry cloned"
+msgstr ""
+
+#: src/gui/window.rs:4444
+msgid "Entry marked as expired"
+msgstr ""
+
+#: src/gui/window.rs:2212
+msgid "Entry updated"
+msgstr ""
+
+#: src/gui/window.rs:1889
+msgid "Entry without group (database root)"
+msgstr ""
+
+#: src/gui/generator.rs:722
+msgid "Excellent"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1422
+msgid "Exclude from database reports"
+msgstr ""
+
+#: src/gui/entry_editor.rs:855 src/gui/generator.rs:247
+msgid "Exclude similar characters"
+msgstr ""
+
+#: src/gui/entry_editor.rs:655
+msgid "Expiration"
+msgstr ""
+
+#: src/gui/window.rs:4446
+msgid "Expiration removed"
+msgstr ""
+
+#: src/gui/window.rs:4436 src/gui/window.rs:4449 src/gui/window.rs:5188
+msgid "Expire Entry"
+msgstr ""
+
+#: src/gui/window.rs:1140
+msgid "Expired"
+msgstr ""
+
+#: src/gui/entry_editor.rs:729
+msgid "Expires in"
+msgstr ""
+
+#: src/gui/totp.rs:690 src/gui/window.rs:5165
+msgid "Export"
+msgstr ""
+
+#: src/gui/window.rs:3991 src/gui/window.rs:3997 src/gui/window.rs:4001
+msgid "Export CSV"
+msgstr ""
+
+#: src/gui/window.rs:3847
+msgid "Export Group"
+msgstr ""
+
+#: src/gui/window.rs:4013 src/gui/window.rs:4019 src/gui/window.rs:4027
+msgid "Export HTML"
+msgstr ""
+
+#: src/gui/totp.rs:656 src/gui/totp.rs:684 src/gui/totp.rs:762 src/gui/totp.rs:766 src/gui/window.rs:5271
+msgid "Export TOTP"
+msgstr ""
+
+#: src/gui/window.rs:4422
+msgid "Export XML"
+msgstr ""
+
+#: src/gui/totp.rs:709
+msgid "Exported {} tokens."
+msgstr ""
+
+#: src/gui/database_settings.rs:1368
+msgid "Exposed Entries"
+msgstr ""
+
+#: src/gui/preferences.rs:1510
+msgid "Exposed database groups:"
+msgstr ""
+
+#: src/gui/preferences.rs:1571 src/gui/preferences.rs:1581
+msgid "Exposed group management will be available in a future release."
+msgstr ""
+
+#: src/gui/preferences.rs:1570 src/gui/preferences.rs:1580
+msgid "Exposed groups"
+msgstr ""
+
+#: src/core/password_rules.rs:26
+msgid "Extended ASCII"
+msgstr ""
+
+#: src/gui/database_settings.rs:926
+msgid "External cipher:"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1103
+msgid "Extra Attributes"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1721 src/gui/entry_editor.rs:2693
+msgid "Favicon"
+msgstr ""
+
+#: src/gui/window.rs:4737
+msgid "Favicon updated"
+msgstr ""
+
+#: src/gui/window.rs:1149 src/gui/window.rs:5284
+msgid "Favorite"
+msgstr ""
+
+#: src/gui/preferences.rs:1525
+msgid "File Name"
+msgstr ""
+
+#: src/gui/preferences.rs:610
+msgid "File manager"
+msgstr ""
+
+#: src/gui/window.rs:1116
+msgid "Filters"
+msgstr ""
+
+#: src/gui/preferences.rs:1389
+msgid "Fingerprint:"
+msgstr ""
+
+#: src/gui/entry_editor.rs:764
+msgid "Follow rules required by the site/application"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1434
+msgid "Foreground color:"
+msgstr ""
+
+#: src/gui/database_settings.rs:1141
+msgid "Forget"
+msgstr ""
+
+#: src/gui/database_settings.rs:1045
+msgid "Forget all site-specific settings in entries"
+msgstr ""
+
+#: src/gui/database_settings.rs:1137
+msgid "Forget site settings"
+msgstr ""
+
+#: src/gui/favicon.rs:190
+msgid "Found"
+msgstr ""
+
+#: src/gui/database_settings.rs:22 src/gui/entry_editor.rs:2314 src/gui/preferences.rs:44 src/gui/preferences.rs:205 src/gui/preferences.rs:1142 src/gui/preferences.rs:1451
+msgid "General"
+msgstr ""
+
+#: src/gui/preferences.rs:1411
+msgid "Generate"
+msgstr ""
+
+#: src/gui/generator.rs:114
+msgid "Generate a new password"
+msgstr ""
+
+#: src/gui/entry_editor.rs:586
+msgid "Generate a password"
+msgstr ""
+
+#: src/gui/entry_editor.rs:859
+msgid "Generate at least one character from each selected group"
+msgstr ""
+
+#: src/gui/generator.rs:107
+msgid "Generated password"
+msgstr ""
+
+#: src/gui/preferences.rs:744
+msgid "Generated password length:"
+msgstr ""
+
+#: src/gui/preferences.rs:806
+msgid "Global Auto-Type shortcut:"
+msgstr ""
+
+#: src/gui/generator.rs:724
+msgid "Good"
+msgstr ""
+
+#: src/gui/totp.rs:759 src/gui/window.rs:5266
+msgid "Google Authenticator QR"
+msgstr ""
+
+#: src/gui/preferences.rs:1526
+msgid "Group"
+msgstr ""
+
+#: src/gui/window.rs:2367
+msgid "Group created"
+msgstr ""
+
+#: src/gui/window.rs:2345
+msgid "Group name"
+msgstr ""
+
+#: src/gui/window.rs:2099
+msgid "Group renamed"
+msgstr ""
+
+#: src/gui/window.rs:1447 src/gui/window.rs:2039 src/gui/window.rs:2146 src/gui/window.rs:2579 src/gui/window.rs:2961 src/gui/window.rs:3166 src/gui/window.rs:5438
+msgid "Groups"
+msgstr ""
+
+#: src/gui/window.rs:4026
+msgid "HTML exported"
+msgstr ""
+
+#: src/gui/window.rs:5143
+msgid "HTML file"
+msgstr ""
+
+#: src/gui/statistics.rs:24
+msgid "Health Check"
+msgstr ""
+
+#: src/gui/window.rs:5441
+msgid "Help"
+msgstr ""
+
+#: src/gui/entry_editor.rs:834 src/gui/generator.rs:234
+msgid "Hex"
+msgstr ""
+
+#: src/gui/window.rs:5412
+msgid "Hide Passwords"
+msgstr ""
+
+#: src/gui/preferences.rs:1105
+msgid "Hide TOTP in the entry preview pane"
+msgstr ""
+
+#: src/gui/window.rs:5407
+msgid "Hide Usernames"
+msgstr ""
+
+#: src/gui/preferences.rs:785
+msgid "Hide expired entries from Auto-Type"
+msgstr ""
+
+#: src/gui/preferences.rs:1113
+msgid "Hide notes in the entry preview pane"
+msgstr ""
+
+#: src/gui/preferences.rs:1097
+msgid "Hide passwords in the entry preview pane"
+msgstr ""
+
+#: src/gui/preferences.rs:1081
+msgid "Hide passwords when editing them"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2316
+msgid "Hide this entry from the browser extension"
+msgstr ""
+
+#: src/gui/preferences.rs:1089
+msgid "Hide usernames when editing them"
+msgstr ""
+
+#: src/gui/database_settings.rs:569
+msgid "History Settings"
+msgstr ""
+
+#: src/gui/statistics.rs:337
+msgid "Hover over the error icons for more information."
+msgstr ""
+
+#: src/gui/statistics.rs:423
+msgid "Hover over the reason to show additional details. Double-click entries to edit."
+msgstr ""
+
+#: src/gui/entry_editor.rs:90
+msgid "Icon"
+msgstr ""
+
+#: src/gui/database_settings.rs:705
+msgid "Icon {}"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2317
+msgid "Ignore Auto-Submit for this entry"
+msgstr ""
+
+#: src/gui/totp_import.rs:94 src/gui/window.rs:4615 src/gui/window.rs:5140
+msgid "Import"
+msgstr ""
+
+#: src/gui/window.rs:3962
+msgid "Import 1Password"
+msgstr ""
+
+#: src/gui/window.rs:3959
+msgid "Import 1Password CSV"
+msgstr ""
+
+#: src/gui/window.rs:3920
+msgid "Import Bitwarden"
+msgstr ""
+
+#: src/gui/window.rs:3917
+msgid "Import Bitwarden JSON"
+msgstr ""
+
+#: src/gui/window.rs:3900 src/gui/window.rs:3903
+msgid "Import CSV"
+msgstr ""
+
+#: src/gui/window.rs:3938 src/gui/window.rs:3944
+msgid "Import KeePass1"
+msgstr ""
+
+#: src/gui/window.rs:3934
+msgid "Import KeePass1 KDB"
+msgstr ""
+
+#: src/gui/window.rs:3979
+msgid "Import OPVault"
+msgstr ""
+
+#: src/gui/window.rs:3976
+msgid "Import OPVault folder"
+msgstr ""
+
+#: src/gui/window.rs:4405 src/gui/window.rs:5120 src/gui/window.rs:5317
+msgid "Import Passkey"
+msgstr ""
+
+#: src/gui/totp.rs:740 src/gui/totp_import.rs:85 src/gui/totp_import.rs:98 src/gui/window.rs:4613 src/gui/window.rs:4621 src/gui/window.rs:5245
+msgid "Import TOTP"
+msgstr ""
+
+#: src/gui/totp_import.rs:143
+msgid "Imported token"
+msgstr ""
+
+#: src/gui/window.rs:3885
+msgid "Imported {} entries"
+msgstr ""
+
+#: src/gui/totp_import.rs:264
+msgid "Imported {} tokens"
+msgstr ""
+
+#: src/core/db.rs:2110
+msgid "Incorrect current master password"
+msgstr ""
+
+#: src/gui/window.rs:3342
+msgid "Incorrect password"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2022
+msgid "Inherit the group's predefined Auto-Type sequence"
+msgstr ""
+
+#: src/gui/preferences.rs:693
+msgid "Input Management"
+msgstr ""
+
+#: src/gui/preferences.rs:69 src/gui/preferences.rs:210
+msgid "Integration with Secret Service"
+msgstr ""
+
+#: src/gui/database_settings.rs:32
+msgid "Integration with Secret…"
+msgstr ""
+
+#: src/gui/preferences.rs:592
+msgid "Interface"
+msgstr ""
+
+#: src/gui/window.rs:1528
+msgid "Interface password or PIN"
+msgstr ""
+
+#: src/gui/database_settings.rs:928
+msgid "Internal cipher:"
+msgstr ""
+
+#: src/format/totp.rs:1231
+msgid "Invalid Google Authenticator migration data"
+msgstr ""
+
+#: src/format/totp.rs:167
+msgid "Invalid JSON: {}"
+msgstr ""
+
+#: src/format/totp.rs:609
+msgid "Invalid TOTP Authenticator backup"
+msgstr ""
+
+#: src/gui/totp.rs:600
+msgid "Invalid TOTP settings."
+msgstr ""
+
+#: src/gui/preferences.rs:451 src/gui/preferences.rs:453
+msgid "Invalid password"
+msgstr ""
+
+#: src/core/db.rs:2720
+msgid "It is not possible to copy a group into itself"
+msgstr ""
+
+#: src/core/db.rs:2768
+msgid "It is not possible to move a group within itself"
+msgstr ""
+
+#: src/gui/window.rs:4930
+msgid "KeePass password manager for GNOME"
+msgstr ""
+
+#: src/gui/window.rs:5132
+msgid "KeePass1 (KDB)"
+msgstr ""
+
+#: src/gui/window.rs:4423
+msgid "KeePassXC XML export is not yet available in this release."
+msgstr ""
+
+#: src/gui/window.rs:4944
+msgid "KeePassXC creators https://keepassxc.org/team/"
+msgstr ""
+
+#: src/gui/preferences.rs:604
+msgid "Keep in background when closing window"
+msgstr ""
+
+#: src/gui/preferences.rs:954
+msgid "Keep the database open for applications and browser extension"
+msgstr ""
+
+#: src/gui/window.rs:1482 src/gui/window.rs:1505 src/gui/window.rs:1517 src/gui/window.rs:1544
+msgid "KeepassGTK"
+msgstr ""
+
+#: src/gui/window.rs:4939
+msgid "KeepassGTK is a fork of KeePassXC, ported to Rust and GTK4/LibAdwaita."
+msgstr ""
+
+#: src/gui/database_settings.rs:1037
+msgid "KeepassGTK-Browser Settings"
+msgstr ""
+
+#: src/gui/window.rs:4874
+msgid "Keeping the window always on top is not supported by Wayland in this version."
+msgstr ""
+
+#: src/gui/preferences.rs:941
+msgid "Keeps the database decrypted in memory so applications and the browser extension can keep accessing it while the interface asks for the password or PIN set below."
+msgstr ""
+
+#: src/gui/database_settings.rs:1062 src/gui/entry_editor.rs:2510
+msgid "Key"
+msgstr ""
+
+#: src/gui/database_settings.rs:935
+msgid "Key Derivation:"
+msgstr ""
+
+#: src/gui/window.rs:1619 src/gui/window.rs:1711
+msgid "Key file"
+msgstr ""
+
+#: src/gui/database_settings.rs:884
+msgid "Key file added — provide it when opening the database"
+msgstr ""
+
+#: src/gui/database_settings.rs:1218
+msgid "Key removed"
+msgstr ""
+
+#: src/gui/window.rs:4915 src/gui/window.rs:5423
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: src/gui/database_settings.rs:1058
+msgid "Keys saved"
+msgstr ""
+
+#: src/gui/database_settings.rs:1282
+msgid "Last Signatory"
+msgstr ""
+
+#: src/gui/statistics.rs:248
+msgid "Last saved on"
+msgstr ""
+
+#: src/gui/preferences.rs:518
+msgid "Launch only one instance of KeepassGTK"
+msgstr ""
+
+#: src/gui/preferences.rs:724 src/gui/window.rs:5391
+msgid "Light"
+msgstr ""
+
+#: src/gui/database_settings.rs:573
+msgid "Limit the number of items in the history, per entry, to:"
+msgstr ""
+
+#: src/gui/database_settings.rs:595
+msgid "Limit the total size of history items, per entry, to:"
+msgstr ""
+
+#: src/gui/preferences.rs:564
+msgid "Load previously opened databases at startup"
+msgstr ""
+
+#: src/gui/statistics.rs:246
+msgid "Location"
+msgstr ""
+
+#: src/gui/window.rs:1044
+msgid "Lock"
+msgstr ""
+
+#: src/gui/tray.rs:307 src/gui/tray.rs:330 src/gui/tray.rs:531
+msgid "Lock All Databases"
+msgstr ""
+
+#: src/gui/window.rs:5082
+msgid "Lock Database"
+msgstr ""
+
+#: src/gui/preferences.rs:912
+msgid "Lock Options"
+msgstr ""
+
+#: src/gui/window.rs:5087
+msgid "Lock all Databases"
+msgstr ""
+
+#: src/gui/preferences.rs:886
+msgid "Lock databases after inactivity of"
+msgstr ""
+
+#: src/gui/preferences.rs:932
+msgid "Lock databases after minimizing the window"
+msgstr ""
+
+#: src/gui/preferences.rs:924
+msgid "Lock databases when the session is locked or the lid is closed"
+msgstr ""
+
+#: src/gui/preferences.rs:938
+msgid "Lock screen"
+msgstr ""
+
+#: src/gui/preferences.rs:415
+msgid "Lock screen password"
+msgstr ""
+
+#: src/gui/preferences.rs:1020
+msgid "Lock screen password set"
+msgstr ""
+
+#: src/gui/window.rs:1537
+msgid "Lock the database"
+msgstr ""
+
+#: src/gui/preferences.rs:989
+msgid "Lock the interface after inactivity of"
+msgstr ""
+
+#: src/gui/preferences.rs:1003
+msgid "Lock the interface when the window is closed"
+msgstr ""
+
+#: src/gui/window.rs:1756
+msgid "Locked"
+msgstr ""
+
+#: src/gui/window.rs:1757
+msgid "Main"
+msgstr ""
+
+#: src/gui/window.rs:1205
+msgid "Main menu"
+msgstr ""
+
+#: src/gui/database_settings.rs:37
+msgid "Maintenance"
+msgstr ""
+
+#: src/gui/preferences.rs:1527
+msgid "Manage"
+msgstr ""
+
+#: src/gui/database_settings.rs:1511
+msgid "Manage custom icons"
+msgstr ""
+
+#: src/gui/preferences.rs:1561
+msgid "Manage exposed group"
+msgstr ""
+
+#: src/gui/preferences.rs:1220
+msgid "Match the URL scheme (example: https://example.com)"
+msgstr ""
+
+#: src/gui/statistics.rs:274
+msgid "Maximum number of times the same password is used"
+msgstr ""
+
+#: src/gui/statistics.rs:272
+msgid "Maximum password reuse"
+msgstr ""
+
+#: src/core/db.rs:3102
+msgid "Medium password"
+msgstr ""
+
+#: src/gui/window.rs:4285 src/gui/window.rs:4313
+msgid "Merge"
+msgstr ""
+
+#: src/gui/window.rs:4302
+msgid "Merge Database"
+msgstr ""
+
+#: src/gui/window.rs:4293 src/gui/window.rs:5125
+msgid "Merge from Database"
+msgstr ""
+
+#: src/gui/preferences.rs:542
+msgid "Minimize the window after unlocking the database"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2481
+msgid "Modified in:"
+msgstr ""
+
+#: src/gui/window.rs:3563
+msgid "Move \"{}\" to the trash?"
+msgstr ""
+
+#: src/gui/window.rs:2996
+msgid "Move {} to the trash?{}"
+msgstr ""
+
+#: src/gui/totp.rs:283 src/gui/totp.rs:386
+msgid "NOTE: These TOTP settings are custom and may not work with other authenticators."
+msgstr ""
+
+#: src/gui/entry_editor.rs:1261
+msgid "Name"
+msgstr ""
+
+#: src/gui/entry_editor.rs:690
+msgid "Never"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1276
+msgid "New"
+msgstr ""
+
+#: src/gui/window.rs:897 src/gui/window.rs:909 src/gui/window.rs:3090 src/gui/window.rs:5048
+msgid "New Database"
+msgstr ""
+
+#: src/gui/window.rs:5183
+msgid "New Entry"
+msgstr ""
+
+#: src/gui/window.rs:5334
+msgid "New Group"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1310
+msgid "New attachment"
+msgstr ""
+
+#: src/gui/window.rs:1487
+msgid "New database"
+msgstr ""
+
+#: src/gui/window.rs:1224 src/gui/window.rs:2263
+msgid "New entry"
+msgstr ""
+
+#: src/gui/window.rs:1233 src/gui/window.rs:2324 src/gui/window.rs:2343 src/gui/window.rs:2358
+msgid "New group"
+msgstr ""
+
+#: src/gui/database_settings.rs:1168
+msgid "No KeePassHTTP data found"
+msgstr ""
+
+#: src/gui/totp.rs:784
+msgid "No TOTP tokens"
+msgstr ""
+
+#: src/format/totp.rs:93
+msgid "No TOTP tokens were found in this file"
+msgstr ""
+
+#: src/gui/window.rs:3777
+msgid "No attachments"
+msgstr ""
+
+#: src/gui/preferences.rs:1632
+msgid "No authorized applications."
+msgstr ""
+
+#: src/gui/window.rs:3116 src/gui/window.rs:3493 src/gui/window.rs:3680 src/gui/window.rs:3836 src/gui/window.rs:3991 src/gui/window.rs:4013
+msgid "No database is open"
+msgstr ""
+
+#: src/gui/window.rs:4220 src/gui/window.rs:4244 src/gui/window.rs:4285 src/gui/window.rs:4329 src/gui/window.rs:4350 src/gui/window.rs:4370 src/gui/window.rs:4390 src/gui/window.rs:4405 src/gui/window.rs:4761
+msgid "No databases are open"
+msgstr ""
+
+#: src/gui/window.rs:3705
+msgid "No databases are open."
+msgstr ""
+
+#: src/gui/window.rs:2324
+msgid "No databases open"
+msgstr ""
+
+#: src/gui/window.rs:4769
+msgid "No entries pending favicon"
+msgstr ""
+
+#: src/gui/window.rs:66
+msgid "No items"
+msgstr ""
+
+#: src/gui/preferences.rs:1022
+msgid "No lock screen password set"
+msgstr ""
+
+#: src/core/db.rs:3089
+msgid "No password defined"
+msgstr ""
+
+#: src/gui/database_settings.rs:773 src/gui/database_settings.rs:854
+msgid "No password set — click to add one"
+msgstr ""
+
+#: src/gui/window.rs:4996
+msgid "No recent database"
+msgstr ""
+
+#: src/gui/window.rs:934
+msgid "No recent vaults"
+msgstr ""
+
+#: src/gui/window.rs:1726
+msgid "No smart cards were detected. Connect a card reader and update to select the certificate."
+msgstr ""
+
+#: src/format/totp.rs:1219
+msgid "No tokens were found in the Google Authenticator export"
+msgstr ""
+
+#: src/gui/totp.rs:813
+msgid "No username"
+msgstr ""
+
+#: src/core/db.rs:1952 src/gui/database_settings.rs:920 src/gui/database_settings.rs:975
+msgid "None"
+msgstr ""
+
+#: src/gui/window.rs:1361
+msgid "None selected"
+msgstr ""
+
+#: src/gui/favicon.rs:199
+msgid "Not found"
+msgstr ""
+
+#: src/gui/entry_editor.rs:604 src/gui/window.rs:5223
+msgid "Notes"
+msgstr ""
+
+#: src/gui/preferences.rs:1258
+msgid "Notify when a browser connects"
+msgstr ""
+
+#: src/gui/statistics.rs:255
+msgid "Number of entries"
+msgstr ""
+
+#: src/gui/statistics.rs:257
+msgid "Number of expired entries"
+msgstr ""
+
+#: src/gui/statistics.rs:254
+msgid "Number of groups"
+msgstr ""
+
+#: src/gui/statistics.rs:277
+msgid "Number of short passwords"
+msgstr ""
+
+#: src/gui/statistics.rs:282
+msgid "Number of weak passwords"
+msgstr ""
+
+#: src/gui/generator.rs:330
+msgid "Number of words:"
+msgstr ""
+
+#: src/gui/database_settings.rs:1018 src/gui/entry_editor.rs:2611 src/gui/entry_editor.rs:2696 src/gui/preferences.rs:1736 src/gui/totp.rs:659 src/gui/totp.rs:698 src/gui/totp.rs:714 src/gui/window.rs:83 src/gui/window.rs:326 src/gui/window.rs:355
+msgid "OK"
+msgstr ""
+
+#: src/gui/window.rs:5134
+msgid "OPVault"
+msgstr ""
+
+#: src/gui/preferences.rs:580
+msgid "On database unlock, show entries that will expire within"
+msgstr ""
+
+#: src/gui/statistics.rs:469
+msgid "Only entries that store a passkey credential are listed here."
+msgstr ""
+
+#: src/gui/entry_editor.rs:1279 src/gui/window.rs:283
+msgid "Open"
+msgstr ""
+
+#: src/gui/window.rs:899 src/gui/window.rs:902 src/gui/window.rs:1490 src/gui/window.rs:3034 src/gui/window.rs:5053
+msgid "Open Database"
+msgstr ""
+
+#: src/gui/window.rs:3632 src/gui/window.rs:3637 src/gui/window.rs:5321
+msgid "Open URL"
+msgstr ""
+
+#: src/gui/entry_editor.rs:502 src/gui/window.rs:1063
+msgid "Open URL in browser"
+msgstr ""
+
+#: src/gui/window.rs:3377
+msgid "Open a vault first"
+msgstr ""
+
+#: src/gui/preferences.rs:713
+msgid "Open the browser by double-clicking the URL field in the displayed entry"
+msgstr ""
+
+#: src/gui/window.rs:1146
+msgid "Passkey"
+msgstr ""
+
+#: src/gui/statistics.rs:29 src/gui/window.rs:4390 src/gui/window.rs:4397 src/gui/window.rs:4412 src/gui/window.rs:5111
+msgid "Passkeys"
+msgstr ""
+
+#: src/gui/database_settings.rs:765 src/gui/entry_editor.rs:584 src/gui/generator.rs:360 src/gui/window.rs:1584
+msgid "Password"
+msgstr ""
+
+#: src/gui/window.rs:1078 src/gui/window.rs:5369
+msgid "Password Generator"
+msgstr ""
+
+#: src/gui/window.rs:4530
+msgid "Password and TOTP copied"
+msgstr ""
+
+#: src/gui/database_settings.rs:815
+msgid "Password changed"
+msgstr ""
+
+#: src/gui/generator.rs:488 src/gui/window.rs:3606
+msgid "Password copied"
+msgstr ""
+
+#: src/gui/window.rs:3851
+msgid "Password for shared database"
+msgstr ""
+
+#: src/gui/generator.rs:437 src/gui/window.rs:3734
+msgid "Password generator"
+msgstr ""
+
+#: src/core/db.rs:3119
+msgid "Password has been used {} times"
+msgstr ""
+
+#: src/gui/tray.rs:227
+msgid "Password manager"
+msgstr ""
+
+#: src/gui/preferences.rs:425
+msgid "Password or PIN"
+msgstr ""
+
+#: src/gui/database_settings.rs:853
+msgid "Password removed"
+msgstr ""
+
+#: src/gui/entry_editor.rs:756
+msgid "Password rules"
+msgstr ""
+
+#: src/gui/database_settings.rs:771 src/gui/database_settings.rs:816
+msgid "Password set, click to change or remove"
+msgstr ""
+
+#: src/core/db.rs:3096
+msgid "Password too weak"
+msgstr ""
+
+#: src/gui/statistics.rs:269
+msgid "Passwords used by more than one entry"
+msgstr ""
+
+#: src/gui/statistics.rs:284
+msgid "Passwords with estimated entropy below 50 bits"
+msgstr ""
+
+#: src/gui/statistics.rs:279
+msgid "Passwords with fewer than 8 characters"
+msgstr ""
+
+#: src/gui/window.rs:1242
+msgid "Paste items"
+msgstr ""
+
+#: src/gui/database_settings.rs:1281 src/gui/statistics.rs:352 src/gui/statistics.rs:437 src/gui/statistics.rs:484
+msgid "Path"
+msgstr ""
+
+#: src/gui/totp.rs:490
+msgid "Period (seconds)"
+msgstr ""
+
+#: src/gui/window.rs:3565
+msgid "Permanently delete \"{}\"? This action cannot be undone."
+msgstr ""
+
+#: src/gui/window.rs:2983
+msgid "Permanently delete {}?{}"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2069
+msgid "Placeholders: {USERNAME} {PASSWORD} {TITLE} {URL} {TAB} {ENTER} {SPACE} {DELAY 100}"
+msgstr ""
+
+#: src/gui/totp.rs:755 src/gui/window.rs:5261
+msgid "Plain text (otpauth URIs)"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2502
+msgid "Plugin data"
+msgstr ""
+
+#: src/gui/generator.rs:728
+msgid "Poor"
+msgstr ""
+
+#: src/gui/entry_editor.rs:679
+msgid "Predefined dates"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1278
+msgid "Preview"
+msgstr ""
+
+#: src/gui/preferences.rs:1119
+msgid "Privacy"
+msgstr ""
+
+#: src/gui/entry_editor.rs:103
+msgid "Properties"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1116
+msgid "Protect"
+msgstr ""
+
+#: src/gui/database_settings.rs:465
+msgid "Public Database Metadata"
+msgstr ""
+
+#: src/gui/generator.rs:705
+msgid "Quality: {}"
+msgstr ""
+
+#: src/gui/tray.rs:309 src/gui/tray.rs:331 src/gui/tray.rs:532 src/gui/window.rs:5175
+msgid "Quit"
+msgstr ""
+
+#: src/gui/statistics.rs:354
+msgid "Reason"
+msgstr ""
+
+#: src/gui/window.rs:5058
+msgid "Recent Databases"
+msgstr ""
+
+#: src/gui/window.rs:907 src/gui/window.rs:929
+msgid "Recent vaults"
+msgstr ""
+
+#: src/gui/entry_editor.rs:776
+msgid "Refuses characters outside selected rules and does not automatically activate rules when typing"
+msgstr ""
+
+#: src/gui/passkey_prompt.rs:26
+msgid "Register passkey?"
+msgstr ""
+
+#: src/gui/preferences.rs:793
+msgid "Relock the previously locked database after running Auto-Type"
+msgstr ""
+
+#: src/gui/statistics.rs:439
+msgid "Relying party"
+msgstr ""
+
+#: src/gui/preferences.rs:812
+msgid "Remember last entered entry for:"
+msgstr ""
+
+#: src/gui/preferences.rs:550
+msgid "Remember previously used databases"
+msgstr ""
+
+#: src/gui/preferences.rs:572
+msgid "Remember the key file and security dongles for the database"
+msgstr ""
+
+#: src/gui/database_settings.rs:841 src/gui/database_settings.rs:1093 src/gui/entry_editor.rs:1122 src/gui/entry_editor.rs:1281 src/gui/entry_editor.rs:2364 src/gui/entry_editor.rs:2526 src/gui/preferences.rs:980 src/gui/preferences.rs:1709
+msgid "Remove"
+msgstr ""
+
+#: src/gui/totp.rs:530
+msgid "Remove TOTP"
+msgstr ""
+
+#: src/gui/database_settings.rs:1138
+msgid "Remove all site-specific settings from this database entries?"
+msgstr ""
+
+#: src/gui/database_settings.rs:782 src/gui/database_settings.rs:835
+msgid "Remove password"
+msgstr ""
+
+#: src/gui/database_settings.rs:1535
+msgid "Remove unused icons"
+msgstr ""
+
+#: src/gui/generator.rs:290
+msgid "Remove word list"
+msgstr ""
+
+#: src/gui/database_settings.rs:1151
+msgid "Removed site-specific settings"
+msgstr ""
+
+#: src/gui/window.rs:4798
+msgid "Rename Group"
+msgstr ""
+
+#: src/gui/window.rs:1263 src/gui/window.rs:1837
+msgid "Rename group"
+msgstr ""
+
+#: src/gui/window.rs:2151
+msgid "Rename mode disabled"
+msgstr ""
+
+#: src/gui/window.rs:4370
+msgid "Reports"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1420
+msgid "Reports and colors"
+msgstr ""
+
+#: src/gui/preferences.rs:1602
+msgid "Restrict access to authorized applications"
+msgstr ""
+
+#: src/gui/preferences.rs:1228
+msgid "Return only the best-matching credentials"
+msgstr ""
+
+#: src/gui/window.rs:1349
+msgid "Return to groups"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1118
+msgid "Reveal"
+msgstr ""
+
+#: src/core/db.rs:2065 src/core/db.rs:3002 src/gui/database_settings.rs:1464 src/gui/preferences.rs:1553
+msgid "Root"
+msgstr ""
+
+#: src/gui/window.rs:1072 src/gui/window.rs:5308
+msgid "Run Auto-Type"
+msgstr ""
+
+#: src/gui/statistics.rs:561
+msgid "Run Online Analysis"
+msgstr ""
+
+#: src/format/totp.rs:66
+msgid "SQLite databases are not supported. Export the tokens from the authenticator app instead."
+msgstr ""
+
+#: src/gui/preferences.rs:59 src/gui/preferences.rs:208
+msgid "SSH Agent"
+msgstr ""
+
+#: src/gui/preferences.rs:1310
+msgid "SSH_AUTH_SOCK override"
+msgstr ""
+
+#: src/gui/preferences.rs:1303
+msgid "SSH_AUTH_SOCK value"
+msgstr ""
+
+#: src/gui/preferences.rs:1322
+msgid "SSH_SK_PROVIDER override"
+msgstr ""
+
+#: src/gui/preferences.rs:1316
+msgid "SSH_SK_PROVIDER value"
+msgstr ""
+
+#: src/gui/window.rs:5390
+msgid "Same as System"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1280 src/gui/preferences.rs:441 src/gui/totp.rs:442 src/gui/window.rs:297 src/gui/window.rs:1042 src/gui/window.rs:3116 src/gui/window.rs:3784
+msgid "Save"
+msgstr ""
+
+#: src/gui/window.rs:3794
+msgid "Save Attachment"
+msgstr ""
+
+#: src/gui/window.rs:5067
+msgid "Save Database"
+msgstr ""
+
+#: src/gui/window.rs:4229 src/gui/window.rs:5072
+msgid "Save Database As"
+msgstr ""
+
+#: src/gui/window.rs:5077
+msgid "Save Database backup"
+msgstr ""
+
+#: src/gui/window.rs:4220 src/gui/window.rs:4232
+msgid "Save as"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2656
+msgid "Save attachment"
+msgstr ""
+
+#: src/gui/database_settings.rs:223
+msgid "Saved Settings"
+msgstr ""
+
+#: src/gui/statistics.rs:353
+msgid "Score"
+msgstr ""
+
+#: src/gui/window.rs:1194 src/gui/window.rs:2624
+msgid "Search"
+msgstr ""
+
+#: src/gui/preferences.rs:1244
+msgid "Search all databases for matching credentials"
+msgstr ""
+
+#: src/gui/totp_import.rs:482 src/gui/window.rs:1105
+msgid "Search entries"
+msgstr ""
+
+#: src/gui/window.rs:1185
+msgid "Search filters"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1880
+msgid "Search icon or favicon"
+msgstr ""
+
+#: src/gui/totp.rs:456
+msgid "Secret key"
+msgstr ""
+
+#: src/gui/database_settings.rs:23 src/gui/preferences.rs:49 src/gui/preferences.rs:206 src/gui/window.rs:4350
+msgid "Security"
+msgstr ""
+
+#: src/gui/window.rs:311
+msgid "Select"
+msgstr ""
+
+#: src/gui/window.rs:3841 src/gui/window.rs:4798 src/gui/window.rs:4814
+msgid "Select a group first"
+msgstr ""
+
+#: src/gui/window.rs:2001
+msgid "Select an entry"
+msgstr ""
+
+#: src/gui/window.rs:3507 src/gui/window.rs:3524 src/gui/window.rs:3585 src/gui/window.rs:3601 src/gui/window.rs:3617 src/gui/window.rs:3632 src/gui/window.rs:3656 src/gui/window.rs:3764 src/gui/window.rs:4436 src/gui/window.rs:4461 src/gui/window.rs:4497 src/gui/window.rs:4522 src/gui/window.rs:4542 src/gui/window.rs:4553 src/gui/window.rs:4577 src/gui/window.rs:4704 src/gui/window.rs:4726
+msgid "Select an entry first"
+msgstr ""
+
+#: src/gui/window.rs:1418 src/gui/window.rs:2003 src/gui/window.rs:2173 src/gui/window.rs:2586
+msgid "Select an entry or group"
+msgstr ""
+
+#: src/gui/preferences.rs:1657
+msgid "Select application"
+msgstr ""
+
+#: src/gui/window.rs:1646
+msgid "Select certificate"
+msgstr ""
+
+#: src/gui/generator.rs:252
+msgid "Select characters from all groups"
+msgstr ""
+
+#: src/gui/window.rs:1261
+msgid "Select entries and groups"
+msgstr ""
+
+#: src/gui/database_settings.rs:871 src/gui/window.rs:1622 src/gui/window.rs:1707 src/gui/window.rs:3041 src/gui/window.rs:3097
+msgid "Select key file"
+msgstr ""
+
+#: src/gui/generator.rs:622
+msgid "Select word list"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1841
+msgid "Selected icon"
+msgstr ""
+
+#: src/gui/preferences.rs:979
+msgid "Set password..."
+msgstr ""
+
+#: src/gui/totp.rs:435
+msgid "Set up TOTP"
+msgstr ""
+
+#: src/gui/totp.rs:785
+msgid "Set up a TOTP token in the entry editor to see it here."
+msgstr ""
+
+#: src/gui/preferences.rs:166 src/gui/window.rs:1080 src/gui/window.rs:5379
+msgid "Settings"
+msgstr ""
+
+#: src/gui/window.rs:3836 src/gui/window.rs:3841 src/gui/window.rs:3851
+msgid "Share Group"
+msgstr ""
+
+#: src/gui/database_settings.rs:1273
+msgid "Sharing"
+msgstr ""
+
+#: src/gui/totp.rs:278 src/gui/totp.rs:370 src/gui/totp.rs:373 src/gui/totp.rs:867 src/gui/window.rs:5237
+msgid "Show QR Code"
+msgstr ""
+
+#: src/gui/window.rs:5236
+msgid "Show TOTP"
+msgstr ""
+
+#: src/gui/preferences.rs:1478
+msgid "Show a notification when clients obtain passwords"
+msgstr ""
+
+#: src/gui/preferences.rs:697
+msgid "Show confirmation before moving entries to trash"
+msgstr ""
+
+#: src/gui/database_settings.rs:1370
+msgid "Show entries from this group:"
+msgstr ""
+
+#: src/gui/statistics.rs:412 src/gui/statistics.rs:528
+msgid "Show expired entries"
+msgstr ""
+
+#: src/gui/preferences.rs:1349
+msgid "Show only warnings and errors"
+msgstr ""
+
+#: src/gui/generator.rs:118
+msgid "Show or hide password"
+msgstr ""
+
+#: src/gui/window.rs:1591
+msgid "Show password"
+msgstr ""
+
+#: src/gui/preferences.rs:596
+msgid "Show system tray icon"
+msgstr ""
+
+#: src/gui/passkey_prompt.rs:51
+msgid "Sign in to the account \"{}\"."
+msgstr ""
+
+#: src/gui/passkey_prompt.rs:27
+msgid "Sign in with passkey?"
+msgstr ""
+
+#: src/gui/preferences.rs:1383
+msgid "Signer:"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1264
+msgid "Size"
+msgstr ""
+
+#: src/gui/entry_editor.rs:791 src/gui/generator.rs:186
+msgid "Size:"
+msgstr ""
+
+#: src/gui/window.rs:1643 src/gui/window.rs:1725
+msgid "Smart card"
+msgstr ""
+
+#: src/gui/window.rs:5348
+msgid "Sort A-Z"
+msgstr ""
+
+#: src/gui/window.rs:5353
+msgid "Sort Z-A"
+msgstr ""
+
+#: src/gui/preferences.rs:526
+msgid "Start KeepassGTK Automatically with System Startup"
+msgstr ""
+
+#: src/gui/preferences.rs:534
+msgid "Start program with minimized window"
+msgstr ""
+
+#: src/gui/preferences.rs:514
+msgid "Startup"
+msgstr ""
+
+#: src/gui/statistics.rs:19 src/gui/window.rs:1076
+msgid "Statistics"
+msgstr ""
+
+#: src/gui/totp.rs:464
+msgid "Steam"
+msgstr ""
+
+#: src/gui/entry_editor.rs:1613
+msgid "Symbolic"
+msgstr ""
+
+#: src/gui/preferences.rs:724
+msgid "System"
+msgstr ""
+
+#: src/gui/generator.rs:604
+msgid "System word list cannot be removed"
+msgstr ""
+
+#: src/gui/totp.rs:247 src/gui/totp.rs:250 src/gui/totp.rs:453 src/gui/totp.rs:789 src/gui/totp.rs:799 src/gui/totp.rs:955 src/gui/totp_import.rs:288 src/gui/window.rs:4497 src/gui/window.rs:4522 src/gui/window.rs:4532 src/gui/window.rs:4542 src/gui/window.rs:4553 src/gui/window.rs:4565 src/gui/window.rs:4577 src/gui/window.rs:4594 src/gui/window.rs:4643 src/gui/window.rs:5302 src/gui/window.rs:5364
+msgid "TOTP"
+msgstr ""
+
+#: src/gui/window.rs:5136
+msgid "TOTP (Aegis, Google Authenticator…)"
+msgstr ""
+
+#: src/gui/window.rs:4504
+msgid "TOTP copied"
+msgstr ""
+
+#: src/gui/totp.rs:708
+msgid "TOTP exported"
+msgstr ""
+
+#: src/gui/window.rs:5151
+msgid "TOTP: Aegis HTML"
+msgstr ""
+
+#: src/gui/window.rs:5146
+msgid "TOTP: Aegis JSON"
+msgstr ""
+
+#: src/gui/window.rs:5161
+msgid "TOTP: Google Authenticator"
+msgstr ""
+
+#: src/gui/window.rs:5156
+msgid "TOTP: plain text"
+msgstr ""
+
+#: src/gui/window.rs:4692
+msgid "Tag added"
+msgstr ""
+
+#: src/gui/window.rs:4690
+msgid "Tag removed"
+msgstr ""
+
+#: src/gui/entry_editor.rs:635 src/gui/window.rs:5285
+msgid "Tags"
+msgstr ""
+
+#: src/gui/preferences.rs:656
+msgid "Target format:"
+msgstr ""
+
+#: src/gui/preferences.rs:679
+msgid "Temporary file moved to local"
+msgstr ""
+
+#: src/gui/database_settings.rs:837
+msgid "The database can be opened without a password. Do you really want to remove the master password?"
+msgstr ""
+
+#: src/gui/preferences.rs:417
+msgid "The database stays open for applications and the browser extension. Set a password or PIN to unlock the interface."
+msgstr ""
+
+#: src/gui/entry_editor.rs:2694
+msgid "The favicon has been downloaded and will be used as a custom icon upon saving."
+msgstr ""
+
+#: src/format/totp.rs:63
+msgid "The file is empty"
+msgstr ""
+
+#: src/gui/window.rs:4826
+msgid "The group and all entries within it will be deleted."
+msgstr ""
+
+#: src/core/db.rs:2559 src/gui/window.rs:588
+msgid "The group name cannot be empty"
+msgstr ""
+
+#: src/core/db.rs:2562
+msgid "The group name cannot contain '/'"
+msgstr ""
+
+#: src/gui/window.rs:1519
+msgid "The interface is locked. The database remains available to applications and the browser extension."
+msgstr ""
+
+#: src/gui/window.rs:3343
+msgid "The lock screen password or PIN does not match."
+msgstr ""
+
+#: src/gui/database_settings.rs:810
+msgid "The password cannot be empty. Use \"Remove password\" to open the database without a password."
+msgstr ""
+
+#: src/gui/preferences.rs:451
+msgid "The password or PIN cannot be left blank."
+msgstr ""
+
+#: src/gui/database_settings.rs:952
+msgid "The selected ciphers will be applied when saving the database."
+msgstr ""
+
+#: src/gui/preferences.rs:453
+msgid "The two entries do not match."
+msgstr ""
+
+#: src/gui/generator.rs:632
+msgid "The word list is empty"
+msgstr ""
+
+#: src/gui/window.rs:5397
+msgid "Theme"
+msgstr ""
+
+#: src/gui/preferences.rs:723
+msgid "Theme:"
+msgstr ""
+
+#: src/gui/totp.rs:219
+msgid "There was an error creating the QR code."
+msgstr ""
+
+#: src/gui/entry_editor.rs:2309
+msgid "These settings affect how the entry behaves with the browser extension."
+msgstr ""
+
+#: src/gui/database_settings.rs:1186
+msgid "This changes the hash used by the browser integration. Connected browsers will need to be associated again."
+msgstr ""
+
+#: src/gui/totp.rs:657
+msgid "This database does not contain any TOTP tokens."
+msgstr ""
+
+#: src/core/db.rs:60
+msgid "This database is in an old format (KDBX 3) that KeepassGTK cannot save. Open it in KeePassXC, use \"Database > Change Database Format\" to convert it to KDBX 4 and try again."
+msgstr ""
+
+#: src/gui/window.rs:4532 src/gui/window.rs:4566
+msgid "This entry does not have TOTP"
+msgstr ""
+
+#: src/gui/window.rs:3637 src/gui/window.rs:4730
+msgid "This entry has no URL"
+msgstr ""
+
+#: src/gui/totp.rs:463
+msgid "Time-based (TOTP)"
+msgstr ""
+
+#: src/gui/preferences.rs:868
+msgid "Timeouts"
+msgstr ""
+
+#: src/gui/entry_editor.rs:484 src/gui/statistics.rs:351 src/gui/statistics.rs:436 src/gui/statistics.rs:483 src/gui/window.rs:5222
+msgid "Title"
+msgstr ""
+
+#: src/gui/generator.rs:323
+msgid "Title Case"
+msgstr ""
+
+#: src/gui/tray.rs:306 src/gui/tray.rs:329 src/gui/tray.rs:530
+msgid "Toggle Window"
+msgstr ""
+
+#: src/gui/window.rs:5439
+msgid "Tools"
+msgstr ""
+
+#: src/gui/database_settings.rs:1280 src/gui/totp.rs:468
+msgid "Type"
+msgstr ""
+
+#: src/gui/generator.rs:323
+msgid "UPPERCASE"
+msgstr ""
+
+#: src/gui/entry_editor.rs:495 src/gui/statistics.rs:485
+msgid "URL"
+msgstr ""
+
+#: src/gui/window.rs:3622
+msgid "URL copied"
+msgstr ""
+
+#: src/gui/window.rs:1060
+msgid "URL options"
+msgstr ""
+
+#: src/gui/statistics.rs:440
+msgid "URLs"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2483
+msgid "UUID:"
+msgstr ""
+
+#: src/gui/database_settings.rs:887
+msgid "Unable to add protection"
+msgstr ""
+
+#: src/gui/database_settings.rs:820
+msgid "Unable to change password"
+msgstr ""
+
+#: src/gui/database_settings.rs:1176
+msgid "Unable to convert"
+msgstr ""
+
+#: src/gui/window.rs:3421
+msgid "Unable to create database"
+msgstr ""
+
+#: src/gui/window.rs:2369
+msgid "Unable to create group"
+msgstr ""
+
+#: src/format/totp.rs:605
+msgid "Unable to decrypt the TOTP Authenticator backup"
+msgstr ""
+
+#: src/gui/window.rs:2925
+msgid "Unable to delete entries"
+msgstr ""
+
+#: src/gui/window.rs:2941
+msgid "Unable to delete groups"
+msgstr ""
+
+#: src/gui/database_settings.rs:1126
+msgid "Unable to disconnect"
+msgstr ""
+
+#: src/gui/window.rs:4744
+msgid "Unable to download favicon from this site"
+msgstr ""
+
+#: src/gui/window.rs:2121
+msgid "Unable to edit the name of this group"
+msgstr ""
+
+#: src/gui/window.rs:2413
+msgid "Unable to paste entries"
+msgstr ""
+
+#: src/gui/window.rs:2427
+msgid "Unable to paste groups"
+msgstr ""
+
+#: src/gui/generator.rs:650
+msgid "Unable to read: {}"
+msgstr ""
+
+#: src/gui/database_settings.rs:1605 src/gui/database_settings.rs:1624
+msgid "Unable to remove icons"
+msgstr ""
+
+#: src/gui/database_settings.rs:1222
+msgid "Unable to remove key"
+msgstr ""
+
+#: src/gui/database_settings.rs:858
+msgid "Unable to remove password"
+msgstr ""
+
+#: src/gui/database_settings.rs:1154
+msgid "Unable to remove settings"
+msgstr ""
+
+#: src/gui/database_settings.rs:225
+msgid "Unable to save"
+msgstr ""
+
+#: src/gui/preferences.rs:167
+msgid "Unable to save: {}"
+msgstr ""
+
+#: src/gui/window.rs:3423
+msgid "Unable to unlock vault"
+msgstr ""
+
+#: src/gui/database_settings.rs:1199
+msgid "Unable to update ID"
+msgstr ""
+
+#: src/gui/statistics.rs:262
+msgid "Unique passwords"
+msgstr ""
+
+#: src/gui/window.rs:1532 src/gui/window.rs:1657 src/gui/window.rs:1675 src/gui/window.rs:1755 src/gui/window.rs:3377
+msgid "Unlock"
+msgstr ""
+
+#: src/gui/window.rs:1573 src/gui/window.rs:1673
+msgid "Unlock vault"
+msgstr ""
+
+#: src/gui/statistics.rs:250
+msgid "Unsaved changes"
+msgstr ""
+
+#: src/format/totp.rs:1006
+msgid "Unsupported HTML backup: no TOTP table found"
+msgstr ""
+
+#: src/format/totp.rs:878
+msgid "Unsupported JSON backup format"
+msgstr ""
+
+#: src/gui/database_settings.rs:1189
+msgid "Update"
+msgstr ""
+
+#: src/gui/database_settings.rs:1047
+msgid "Update Database Root Group ID"
+msgstr ""
+
+#: src/gui/database_settings.rs:1185
+msgid "Update Root Group ID"
+msgstr ""
+
+#: src/gui/database_settings.rs:1197
+msgid "Updated root group ID"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2025
+msgid "Use a custom Auto-Type sequence:"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2087
+msgid "Use a specific sequence for this association:"
+msgstr ""
+
+#: src/gui/preferences.rs:669
+msgid "Use alternative save method (may resolve issues with Dropbox, Google Drive, GVFS, etc.)"
+msgstr ""
+
+#: src/gui/preferences.rs:1073
+msgid "Use placeholder for empty password fields"
+msgstr ""
+
+#: src/gui/database_settings.rs:615
+msgid "Use recycle bin"
+msgstr ""
+
+#: src/gui/preferences.rs:1123
+msgid "Use the DuckDuckGo service to download icons from websites"
+msgstr ""
+
+#: src/gui/preferences.rs:769
+msgid "Use the entry URL to match the window for global Auto-Type"
+msgstr ""
+
+#: src/gui/preferences.rs:761
+msgid "Use the entry title to match the window for global Auto-Type"
+msgstr ""
+
+#: src/gui/entry_editor.rs:767
+msgid "Use these rules when generating the password and validating typing"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2319
+msgid "Use this entry only with Basic HTTP Authentication"
+msgstr ""
+
+#: src/gui/entry_editor.rs:567 src/gui/statistics.rs:438
+msgid "Username"
+msgstr ""
+
+#: src/gui/window.rs:3590
+msgid "Username copied"
+msgstr ""
+
+#: src/gui/database_settings.rs:1067 src/gui/entry_editor.rs:2513
+msgid "Value"
+msgstr ""
+
+#: src/gui/window.rs:5440
+msgid "View"
+msgstr ""
+
+#: src/gui/window.rs:1048
+msgid "View or Edit Entry"
+msgstr ""
+
+#: src/gui/statistics.rs:39
+msgid "WARNING: This report requires sending information to the online service Have I Been Pwned (https://haveibeenpwned.com). If you continue, the passwords in the database will be hashed and the first five characters of those hashes will be sent securely to this service. Your database remains secure and cannot be reconstructed from this information. However, the number of passwords sent and your IP address will be exposed to this service."
+msgstr ""
+
+#: src/gui/favicon.rs:107
+msgid "Waiting"
+msgstr ""
+
+#: src/gui/database_settings.rs:467
+msgid "Warning: The following settings are not encrypted."
+msgstr ""
+
+#: src/gui/generator.rs:726
+msgid "Weak"
+msgstr ""
+
+#: src/core/db.rs:3099 src/gui/window.rs:1143
+msgid "Weak password"
+msgstr ""
+
+#: src/gui/window.rs:1754
+msgid "Welcome"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2075
+msgid "Window Associations"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2128
+msgid "Window Title:"
+msgstr ""
+
+#: src/gui/preferences.rs:1609
+msgid "With the restriction enabled, only the programs in this list can read and write passwords through the Secret Service. An empty list blocks all programs. Entries can be the full executable path (/usr/bin/firefox) or just the name (firefox)."
+msgstr ""
+
+#: src/gui/generator.rs:333
+msgid "Word box:"
+msgstr ""
+
+#: src/gui/generator.rs:361
+msgid "Word list"
+msgstr ""
+
+#: src/gui/generator.rs:328
+msgid "Word list:"
+msgstr ""
+
+#: src/gui/generator.rs:332
+msgid "Word separator:"
+msgstr ""
+
+#: src/gui/preferences.rs:680
+msgid "Write directly to file"
+msgstr ""
+
+#: src/gui/window.rs:5144
+msgid "XML file"
+msgstr ""
+
+#: src/gui/totp.rs:576
+msgid "You have entered an invalid secret key. The key must be in Base32 format."
+msgstr ""
+
+#: src/gui/entry_editor.rs:1338 src/gui/entry_editor.rs:1361 src/gui/entry_editor.rs:1379 src/gui/entry_editor.rs:1397
+msgid "attachment"
+msgstr ""
+
+#: src/gui/preferences.rs:749
+msgid "characters"
+msgstr ""
+
+#: src/gui/preferences.rs:587
+msgid "days"
+msgstr ""
+
+#: src/gui/preferences.rs:557
+msgid "files"
+msgstr ""
+
+#: src/gui/totp_import.rs:334
+msgid "has TOTP"
+msgstr ""
+
+#: src/gui/generator.rs:323
+msgid "lowercase"
+msgstr ""
+
+#: src/gui/statistics.rs:251
+msgid "no"
+msgstr ""
+
+#: src/gui/preferences.rs:1371
+msgid "user"
+msgstr ""
+
+#: src/gui/statistics.rs:251
+msgid "yes"
+msgstr ""
+
+#: src/gui/entry_editor.rs:2030
+msgid "{USERNAME}{TAB}{PASSWORD}{ENTER}"
+msgstr ""
+
+#: src/gui/database_settings.rs:1172
+msgid "{} KeePassHTTP field(s) converted"
+msgstr ""
+
+#: src/gui/statistics.rs:293
+msgid "{} characters"
+msgstr ""
+
+#: src/gui/window.rs:2857
+msgid "{} copied"
+msgstr ""
+
+#: src/gui/window.rs:2832
+msgid "{} cut"
+msgstr ""
+
+#: src/gui/window.rs:67
+msgid "{} entry/entries"
+msgstr ""
+
+#: src/gui/window.rs:69
+msgid "{} entry/entries and {} group/groups"
+msgstr ""
+
+#: src/gui/window.rs:4308
+msgid "{} entry/entries merged"
+msgstr ""
+
+#: src/gui/window.rs:68
+msgid "{} group/groups"
+msgstr ""
+
+#: src/gui/database_settings.rs:1600
+msgid "{} icon(s) removed"
+msgstr ""
+
+#: src/gui/window.rs:2970
+msgid "{} item(s) deleted"
+msgstr ""
+
+#: src/gui/window.rs:2968
+msgid "{} item(s) moved to the trash"
+msgstr ""
+
+#: src/gui/window.rs:2747
+msgid "{} items selected"
+msgstr ""
+
+#: src/gui/window.rs:2441
+msgid "{} moved"
+msgstr ""
+
+#: src/gui/favicon.rs:212
+msgid "{} of {} — {} favicon(s) found"
+msgstr ""
+
+#: src/gui/window.rs:2443
+msgid "{} pasted"
+msgstr ""
+
+#: src/gui/database_settings.rs:1618
+msgid "{} unused icon(s) removed"
+msgstr ""
+
+#: src/gui/totp.rs:333 src/gui/totp.rs:948
+msgid "{}s"
+msgstr ""

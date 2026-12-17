@@ -1,0 +1,9 @@
+{
+  "name": "io.github.keepassgtk.browser",
+  "description": "KeepassGTK browser integration",
+  "path": "/usr/bin/keepassgtk-proxy",
+  "type": "stdio",
+  "allowed_extensions": [
+    "keepassgtk-browser@keepassgtk"
+  ]
+}

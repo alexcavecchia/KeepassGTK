@@ -1,0 +1,8 @@
+{
+  "uuid": "keepassgtk@keepassgtk.github.io",
+  "name": "KeepassGTK Quick Settings",
+  "description": "Control the KeepassGTK password manager from GNOME: the System Status Area icon mirrors the legacy tray icon (unlocked/locked), while the Quick Settings button locks or unlocks the database, brings the window forward, launches the application and quits it. On GNOME the legacy tray icon is skipped, so only one icon is shown.",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "url": "https://github.com/keepassgtk/keepassgtk",
+  "version": 3
+}

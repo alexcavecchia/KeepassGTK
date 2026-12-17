@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.keepassgtk.KeepassGTK</id>
+  <name>KeepassGTK</name>
+  <summary>Password manager</summary>
+  <description><p>KeepassGTK is a password manager ported from KeePassXC to Rust with a LibAdwaita interface.</p></description>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LGPL-2.1-or-later</project_license>
+  <launchable type="desktop-id">io.github.keepassgtk.KeepassGTK.desktop</launchable>
+</component>

@@ -1,0 +1,58 @@
+# Arch Linux PKGBUILD for KeepassGTK.
+#
+# This is the makepkg alternative to scripts/build-arch.sh. It rebuilds the
+# application from source and installs the same payload as the other packages.
+#
+# Usage:
+#   cd packaging/arch
+#   # Provide the source tarball next to this file (created from a release or
+#   # with `git archive`), keeping the name declared in `source`.
+#   makepkg -si
+#
+# `sha256sums` is set to SKIP because the tarball is produced locally; replace
+# it with the published checksum when packaging an official release.
+
+pkgname=keepassgtk
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Password manager with a LibAdwaita interface (Rust port of KeePassXC)"
+arch=('x86_64' 'aarch64')
+url="https://github.com/keepassgtk/keepassgtk"
+license=('LGPL-2.1-or-later')
+depends=('gtk4' 'libadwaita' 'libsodium' 'curl' 'hicolor-icon-theme')
+makedepends=('rust' 'cargo' 'gettext')
+source=("$pkgname-$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+    cd "$srcdir/$pkgname-$pkgver"
+    cargo build --release --offline --frozen
+}
+
+package() {
+    cd "$srcdir/$pkgname-$pkgver"
+
+    install -Dm755 target/release/keepassgtk "$pkgdir/usr/bin/keepassgtk"
+    install -Dm755 target/release/keepassgtk-proxy "$pkgdir/usr/bin/keepassgtk-proxy"
+
+    install -Dm644 data/io.github.keepassgtk.KeepassGTK.desktop \
+        "$pkgdir/usr/share/applications/io.github.keepassgtk.KeepassGTK.desktop"
+    install -Dm644 data/io.github.keepassgtk.KeepassGTK.service \
+        "$pkgdir/usr/share/dbus-1/services/io.github.keepassgtk.KeepassGTK.service"
+    install -Dm644 data/io.github.keepassgtk.KeepassGTK.metainfo.xml \
+        "$pkgdir/usr/share/metainfo/io.github.keepassgtk.KeepassGTK.metainfo.xml"
+
+    cp -a data/icons/hicolor "$pkgdir/usr/share/icons/"
+
+    install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+
+    install -Dm644 gnome-extension/keepassgtk@keepassgtk.github.io/metadata.json \
+        "$pkgdir/usr/share/gnome-shell/extensions/keepassgtk@keepassgtk.github.io/metadata.json"
+    install -Dm644 gnome-extension/keepassgtk@keepassgtk.github.io/extension.js \
+        "$pkgdir/usr/share/gnome-shell/extensions/keepassgtk@keepassgtk.github.io/extension.js"
+
+    # build.rs already compiled the non-empty catalogs into target/release/locale.
+    if [ -d target/release/locale ]; then
+        cp -a target/release/locale/. "$pkgdir/usr/share/locale/"
+    fi
+}
